@@ -1,0 +1,2 @@
+# Portrait 1242x2688, maintain aspect ratio then pad with white
+tmp=$(mktemp -t sips) && sips -Z 2688 input.png --out "$tmp" && sips --padToHeightWidth 2688 1242 "$tmp" --padColor FFFFFF --out output.png && rm "$tmp"
